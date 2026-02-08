@@ -1,3 +1,4 @@
+```
 #$HOME/.config/ghostty/config
 # テーマ設定
 theme = Broadcast
@@ -27,3 +28,4 @@ clipboard-write = allow
 keybind = super+n=new_window
 keybind = super+t=new_tab
 font-thicken
+```
